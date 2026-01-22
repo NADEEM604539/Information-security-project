@@ -1,0 +1,70 @@
+0️⃣ Normal Traffic
+
+Meaning: Legitimate and safe network activity.
+
+Authorized users
+
+No malicious intent
+
+Used as baseline for detection
+
+Example: Browsing a website normally.
+
+1️⃣ Denial of Service (DoS)
+
+Meaning: Overloading a system to make it unavailable.
+
+Floods server with requests
+
+Exhausts CPU, memory, or bandwidth
+
+Goal: Stop legitimate users from accessing services.
+
+2️⃣ Probe (Scanning)
+
+Meaning: Scanning a network to find weaknesses.
+
+Checks open ports and services
+
+Reconnaissance step before attacks
+
+Goal: Gather information about the target.
+
+3️⃣ Remote to Local (R2L)
+
+Meaning: Gaining local user access from a remote system.
+
+No prior account
+
+Uses password guessing or exploits
+
+Goal: Unauthorized login as a normal user.
+
+4️⃣ User to Root (U2R)
+
+Meaning: Escalating privileges from user to admin/root.
+
+Attacker already logged in
+
+Exploits system vulnerabilities
+
+Goal: Gain full system control.
+
+5️⃣ Botnet
+
+Meaning: Network of infected devices controlled remotely.
+
+Uses command-and-control (C2)
+
+Performs large-scale attacks
+
+Goal: Coordinated attacks like DDoS or spam.
+
+📌 Quick Summary
+Class	Attack	Purpose
+0	Normal	Legitimate traffic
+1	DoS	Disrupt service
+2	Probe	Find vulnerabilities
+3	R2L	Unauthorized login
+4	U2R	Privilege escalation
+5	Botnet	Mass attacks
